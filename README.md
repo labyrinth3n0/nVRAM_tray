@@ -31,7 +31,8 @@ Windows10/11のタスクトレイにVRAM使用率を表示するだけの軽量�
   <img width="360" height="197" alt="win_r_shell" src="https://github.com/user-attachments/assets/3e007106-0161-47da-a9d9-1e6212916520" />
   　  
     
-* [通知領域アイコン]の設定で "nVRAM_tray.exe"を"アイコンと通知を表示"に設定します。  
+* [通知領域アイコン]の設定が出現します。  
+  [nVRAM_tray.exe]を[アイコンと通知を表示]に設定しましょう。  
   
   <img width="658" height="264" alt="trayicon_settings" src="https://github.com/user-attachments/assets/23cf77a6-59f2-4a93-8481-341b46428c4e" />
   　  
